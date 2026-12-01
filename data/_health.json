@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-12-01",
   "sources": {
     "fred": {
       "status": "ok",
@@ -22,8 +22,9 @@
       "data_through": "2026-10-01"
     },
     "stackexchange": {
-      "status": "ok",
-      "data_through": "2026-10-01"
+      "status": "failed",
+      "error": "SourceError: https://api.stackexchange.com/2.3/questions returned 400: {\"error_id\":502,\"error_message\":\"Violation of backoff parameter\",\"error_name\":\"throttle_violation\"}",
+      "since": "2026-12-01"
     }
   }
 }

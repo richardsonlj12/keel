@@ -7,7 +7,7 @@
   "source_name": "Census Business Trends and Outlook Survey (BTOS), by employment size class",
   "source_url": "https://www.census.gov/hfp/btos",
   "license": "US government work, public domain",
-  "fetched_at": "2026-11-23T23:07:44Z",
+  "fetched_at": "2026-12-01T00:43:11Z",
   "data_through": "2026-11-15",
   "max_lag_days": 45,
   "breaks": [],
