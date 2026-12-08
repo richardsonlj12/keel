@@ -7,7 +7,7 @@
   "source_name": "BEA National Income and Product Accounts, via FRED",
   "source_url": "https://fred.stlouisfed.org/series/CPATAX",
   "license": "US government work, public domain",
-  "fetched_at": "2026-12-01T00:43:07Z",
+  "fetched_at": "2026-12-08T01:00:08Z",
   "data_through": "2026-07-01",
   "max_lag_days": 180,
   "breaks": [],

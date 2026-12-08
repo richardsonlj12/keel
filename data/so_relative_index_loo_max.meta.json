@@ -7,8 +7,8 @@
   "source_name": "Stack Exchange API",
   "source_url": "https://api.stackexchange.com/docs/questions",
   "license": "CC BY-SA",
-  "fetched_at": "2026-11-23T23:08:04Z",
-  "data_through": "2026-10-01",
+  "fetched_at": "2026-12-08T01:00:29Z",
+  "data_through": "2026-11-01",
   "max_lag_days": 60,
   "breaks": [],
   "annotations": [

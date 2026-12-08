@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "sources": {
     "fred": {
       "status": "ok",
@@ -11,7 +11,7 @@
     },
     "btos": {
       "status": "ok",
-      "data_through": "2026-11-15"
+      "data_through": "2026-11-29"
     },
     "aei": {
       "status": "ok",
@@ -19,12 +19,11 @@
     },
     "wikimedia": {
       "status": "ok",
-      "data_through": "2026-10-01"
+      "data_through": "2026-11-01"
     },
     "stackexchange": {
-      "status": "failed",
-      "error": "SourceError: https://api.stackexchange.com/2.3/questions returned 400: {\"error_id\":502,\"error_message\":\"Violation of backoff parameter\",\"error_name\":\"throttle_violation\"}",
-      "since": "2026-12-01"
+      "status": "ok",
+      "data_through": "2026-11-01"
     }
   }
 }
